@@ -7,6 +7,8 @@ import javax.swing.JPanel;
 import javax.swing.border.EmptyBorder;
 import javax.swing.JToolBar;
 import javax.swing.JLabel;
+import javax.swing.JOptionPane;
+
 import java.awt.Font;
 import javax.swing.SwingConstants;
 import javax.swing.JTextField;
@@ -14,6 +16,8 @@ import javax.swing.JComboBox;
 import javax.swing.JButton;
 import javax.swing.ImageIcon;
 import javax.swing.DefaultComboBoxModel;
+import java.awt.event.ActionListener;
+import java.awt.event.ActionEvent;
 
 public class GUI extends JFrame {
 
@@ -52,6 +56,33 @@ public class GUI extends JFrame {
 		JToolBar toolBar = new JToolBar();
 		toolBar.setBounds(0, 0, 198, 35);
 		contentPane.add(toolBar);
+		
+		JButton btnNewButton_1 = new JButton("Buscar");
+		btnNewButton_1.addActionListener(new ActionListener() {
+			public void actionPerformed(ActionEvent e) {
+				//String nombre = JOptionPane.showInputDialog("Ingresa el nombre:");
+
+			    //if (nombre == null || nombre.isEmpty()) {
+			     //   JOptionPane.showMessageDialog(null, "Nombre vacío");
+			     //   return;
+			   // }
+
+			    //Registro = personas.get(nombre);
+
+			   // if (persona != null) {
+			       // String historial = persona.obtenerHistorial();
+
+			      //  if (historial.isEmpty()) {
+			        //    JOptionPane.showMessageDialog(null, "No hay registros para " + nombre);
+			        //} else {
+			         //   JOptionPane.showMessageDialog(null, "Historial de " + nombre + ":\n\n" + historial);
+			        //}
+			    //} else {
+			       // JOptionPane.showMessageDialog(null, "La persona no existe");
+			    //}
+			}
+		});
+		toolBar.add(btnNewButton_1);
 		
 		JLabel Titulo = new JLabel("Controlador de glucosa");
 		Titulo.setHorizontalAlignment(SwingConstants.CENTER);
