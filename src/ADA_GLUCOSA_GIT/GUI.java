@@ -5,11 +5,22 @@ import java.awt.EventQueue;
 import javax.swing.JFrame;
 import javax.swing.JPanel;
 import javax.swing.border.EmptyBorder;
+import javax.swing.JToolBar;
+import javax.swing.JLabel;
+import java.awt.Font;
+import javax.swing.SwingConstants;
+import javax.swing.JTextField;
+import javax.swing.JComboBox;
+import javax.swing.JButton;
+import javax.swing.ImageIcon;
+import javax.swing.DefaultComboBoxModel;
 
 public class GUI extends JFrame {
 
 	private static final long serialVersionUID = 1L;
 	private JPanel contentPane;
+	private JTextField textField;
+	private JTextField textField_1;
 
 	/**
 	 * Launch the application.
@@ -36,7 +47,80 @@ public class GUI extends JFrame {
 		contentPane = new JPanel();
 		contentPane.setBorder(new EmptyBorder(5, 5, 5, 5));
 		setContentPane(contentPane);
+		contentPane.setLayout(null);
+		
+		JToolBar toolBar = new JToolBar();
+		toolBar.setBounds(0, 0, 198, 35);
+		contentPane.add(toolBar);
+		
+		JLabel Titulo = new JLabel("Controlador de glucosa");
+		Titulo.setHorizontalAlignment(SwingConstants.CENTER);
+		Titulo.setFont(new Font("Tw Cen MT", Font.PLAIN, 15));
+		Titulo.setBounds(130, 35, 164, 24);
+		contentPane.add(Titulo);
+		
+		JLabel lblNombre = new JLabel("Nombre:");
+		lblNombre.setHorizontalAlignment(SwingConstants.LEFT);
+		lblNombre.setFont(new Font("Tw Cen MT", Font.PLAIN, 15));
+		lblNombre.setBounds(10, 70, 164, 24);
+		contentPane.add(lblNombre);
+		
+		JLabel lblValor = new JLabel("Valor:");
+		lblValor.setHorizontalAlignment(SwingConstants.LEFT);
+		lblValor.setFont(new Font("Tw Cen MT", Font.PLAIN, 15));
+		lblValor.setBounds(10, 105, 164, 24);
+		contentPane.add(lblValor);
+		
+		textField = new JTextField();
+		textField.setColumns(10);
+		textField.setBounds(82, 73, 235, 20);
+		contentPane.add(textField);
+		
+		textField_1 = new JTextField();
+		textField_1.setColumns(10);
+		textField_1.setBounds(82, 108, 235, 20);
+		contentPane.add(textField_1);
+		
+		JLabel lblFecha = new JLabel("Dia:");
+		lblFecha.setHorizontalAlignment(SwingConstants.LEFT);
+		lblFecha.setFont(new Font("Tw Cen MT", Font.PLAIN, 15));
+		lblFecha.setBounds(10, 146, 56, 24);
+		contentPane.add(lblFecha);
+		
+		JComboBox comboBox = new JComboBox();
+		comboBox.setModel(new DefaultComboBoxModel(new String[] {"1", "2", "3", "4", "5", "6", "7", "8", "9", "10", "11", "12", "13", "14", "15", "16", "17", "18", "19", "20", "21", "22", "23", "24", "25", "26", "27", "28", "29", "30"}));
+		comboBox.setMaximumRowCount(30);
+		comboBox.setBounds(46, 148, 56, 22);
+		contentPane.add(comboBox);
+		
+		JLabel lblMes = new JLabel("Mes:");
+		lblMes.setHorizontalAlignment(SwingConstants.LEFT);
+		lblMes.setFont(new Font("Tw Cen MT", Font.PLAIN, 15));
+		lblMes.setBounds(112, 146, 56, 24);
+		contentPane.add(lblMes);
+		
+		JComboBox comboBox_1 = new JComboBox();
+		comboBox_1.setModel(new DefaultComboBoxModel(new String[] {"Enero", "Febrero", "Marzo", "Abril", "Mayo", "Junio", "Julio", "Agosto", "Septiembre", "Octubre", "Noviembre", "Diciembre"}));
+		comboBox_1.setMaximumRowCount(12);
+		comboBox_1.setBounds(152, 148, 96, 22);
+		contentPane.add(comboBox_1);
+		
+		JLabel lblAo = new JLabel("Año:");
+		lblAo.setHorizontalAlignment(SwingConstants.LEFT);
+		lblAo.setFont(new Font("Tw Cen MT", Font.PLAIN, 15));
+		lblAo.setBounds(258, 146, 56, 24);
+		contentPane.add(lblAo);
+		
+		JComboBox comboBox_1_1 = new JComboBox();
+		comboBox_1_1.setModel(new DefaultComboBoxModel(new String[] {"2026", "2027", "2028", "2029", "2030"}));
+		comboBox_1_1.setMaximumRowCount(5);
+		comboBox_1_1.setBounds(304, 148, 56, 22);
+		contentPane.add(comboBox_1_1);
+		
+		JButton btnNewButton = new JButton("Registrar");
+		btnNewButton.setIcon(new ImageIcon("C:\\Users\\miche\\Downloads\\registrar.png"));
+		btnNewButton.setBounds(130, 199, 154, 22);
+		contentPane.add(btnNewButton);
 
 	}
-
 }
